@@ -116,6 +116,7 @@ Torrent streams:
 
 - [IMDb list](https://github.com/jaruba/stremio-imdb-list): Allows you to use any IMDb list as catalog
 - [IMDb tag](https://github.com/jaruba/stremio-imdb-tag): Allows you to dynamically create a catalog from an IMDb tag
+- [Kids+](https://github.com/jonathanmercutio2013/kids-plus): Kid-safe movie and series catalogs by age band (0+ to 12+) using official US ratings and TMDB genres, with filtered search and seasonal rows. English, Spanish, Portuguese and French ([configure](https://kids-plus.jonathanmercutio.workers.dev/configure))
 - [Kitsu animes](https://github.com/TheBeastLT/stremio-kitsu-anime): Provides several [Kitsu](https://kitsu.io) anime catalogs (All, Top Rated, Most Popular, Trending) and metadata for them
 - [Top movies](https://github.com/doingodswork/stremio-top-movies): Contains multiple catalogs of top movies: IMDb Top 250, IMDb Most Popular, Top Box Office, Rotten Tomatoes Certified Fresh Movies, Academy Award for Best Picture, Cannes Film Festival Palme, Venice Film Festival Golden Lion, Berlin International Film Festival Golden Bear
 
