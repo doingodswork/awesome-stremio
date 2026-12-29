@@ -9,10 +9,11 @@
 3. [Tools](#tools)
 4. [Addons](#addons)
     1. [Movies & TV shows](#Movies--TV-shows)
-    2. [Live TV](#Live-TV)
-    3. [Podcasts](#Podcasts)
-    4. [Subtitles](#subtitles)
-    5. [Catalogs](#catalogs)
+    2. [Adult](#adult)
+    3. [Live TV](#Live-TV)
+    4. [Podcasts](#Podcasts)
+    5. [Subtitles](#subtitles)
+    6. [Catalogs](#catalogs)
 5. [Tutorials](#tutorials)
 6. [Addon Developer Resources](#Addon-Developer-Resources)
 7. [Contribute](#contribute)
@@ -98,6 +99,10 @@ Torrent streams:
 - [rarbg](https://github.com/sebastiencs/rarbg-addon): Torrent addon for RARBG
 - [Stream Quality Filter (aka "SQF")](https://github.com/sleeyax/stremio-addons/tree/master/packages/addons/stream-quality-filter): Fetches streams from RARBG, 1337x, YTS and TPB+ addons, removes duplicates and sorts them by quality
 - [ThePirateBay+](https://github.com/TheBeastLT/stremio-thepiratebay-plus): Torrent addon for The Pirate Bay
+
+### Adult
+
+- [JAVSTREAMIO](https://github.com/borepig/javstreamio): 18+ addon for censored and uncensored JAV, hentai, western and Asian (Cat III) catalogs with posters, metadata and streams via debrid (TorBox, Real-Debrid, PikPak, AllDebrid, Premiumize, Debrid-Link) or P2P
 
 ### Live TV
 
