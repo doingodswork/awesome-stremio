@@ -79,6 +79,7 @@ Torrent and HTTP streams:
 
 - [Orion](https://github.com/gorlev/orion-stremio-addon): Torrent and Debrid addon with Orion as source and support for multiple debrid services (via Orion: RealDebrid, Premiumize, Offcloud)
 - [Torrentio](https://github.com/TheBeastLT/torrentio-scraper): Torrent and Debrid addon with multiple sources (YTS, EZTV, RARBG, 1337x, ThePirateBay, KickassTorrents, HorribleSubs) and support for multiple debrid services (RealDebrid, AllDebrid, Premiumize, Put.io, DebridLink)
+- [Torrentio2](https://github.com/Treamz/torrentio-addon): Torrent and Debrid addon with a PostgreSQL torrent database and on-demand scraping, sources YTS/EZTV/1337x/TPB/KickAss/TorrentGalaxy/Rutracker and debrid support (RealDebrid, Premiumize, AllDebrid, TorBox, Put.io)
 
 HTTP streams only (no P2P uploading):
 
